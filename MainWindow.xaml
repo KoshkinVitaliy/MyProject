@@ -1,0 +1,147 @@
+﻿<Window x:Class="MyProject.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MyProject"
+        mc:Ignorable="d"
+        Title="Моё окно" 
+        MinHeight="900" 
+        MinWidth="600"
+        Height="900"
+        Width="600"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BackroundBrush}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition />
+            <RowDefinition />
+            <RowDefinition />
+            <RowDefinition />
+            <RowDefinition />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />
+            <ColumnDefinition />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.ColumnSpan="4"
+                   Name="ResultTextBlock"
+                   Foreground="White"
+                   FontSize="32"
+                   HorizontalAlignment="Right"
+                   VerticalAlignment="Bottom"
+                   Padding="30"/>
+        <Button Grid.Row="1"
+                Grid.Column="0"
+                Content="X"
+                Style="{StaticResource ButtonStyle}"
+                Background="Gray"
+                Click="DeleteButtonClick"/>
+        <Button Grid.Row="1"
+               Grid.Column="1"
+               Content="AC"
+                Background="Gray"
+                Click="ClearButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="1"
+               Grid.Column="2"
+               Content="%"
+                Background="Gray"
+                Click="PercentButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="1"
+               Grid.Column="3"
+               Content="/"
+                Background="Orange"
+                Click="DivideButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="2"
+               Grid.Column="0"
+               Content="7"
+                Style="{StaticResource ButtonStyle}"
+                Click="SevenButtonClick"/>
+        <Button Grid.Row="2"
+               Grid.Column="1"
+               Content="8"
+                Click="EightButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="2"
+               Grid.Column="2"
+               Content="9"
+                Click="NineButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="2"
+               Grid.Column="3"
+               Content="*"
+                Click="MultiplyButtonClick"
+                Background="Orange"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="3"
+                Grid.Column="0"
+                Content="4"
+                Click="FourButtonClick"
+                Style="{StaticResource ButtonStyle}" />
+        <Button Grid.Row="3"
+               Grid.Column="1"
+               Content="5"
+                Click="FiveButtonClick"
+                Style="{StaticResource ButtonStyle}" />
+        <Button Grid.Row="3"
+                Grid.Column="2"
+                Content="6"
+                Click="SixButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="3"
+                Grid.Column="3"
+                Content="-"
+                Click="MinusButtonClick"
+                Background="Orange"
+                Style="{StaticResource ButtonStyle}" />
+        <Button Grid.Row="4"
+                Grid.Column="0"
+                Content="1"
+                Click="OneButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="4"
+                Grid.Column="1"
+                Content="2"
+                Click="TwoButtonClick"
+                Style="{StaticResource ButtonStyle}" />
+        <Button Grid.Row="4"
+                Grid.Column="2"
+                Content="3"
+                Click="ThreeButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="4"
+                Grid.Column="3"
+                Content="+"
+                Click="PlusButtonClick"
+                Background="Orange"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="5"
+                Grid.Column="0"
+                Content="+/-"
+                Click="PlusAndMinusButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="5"
+               Grid.Column="1"
+               Content="0"
+                Click="ZeroButtonClick"
+                Style="{StaticResource ButtonStyle}" />
+        <Button Grid.Row="5"
+               Grid.Column="2"
+               Content="."
+                Click="CommaButtonClick"
+                Style="{StaticResource ButtonStyle}"/>
+        <Button Grid.Row="5"
+                Grid.Column="3"
+                Content="="
+                Click="EqualsButtonClick"
+                Background="Orange"
+                Style="{StaticResource ButtonStyle}"/>
+    </Grid>
+</Window>
